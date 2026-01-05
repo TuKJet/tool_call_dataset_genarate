@@ -1,0 +1,21 @@
+{
+  "api_type": "ollama",
+  "api_base": "http://localhost:11434",
+  "api_key": "empty",
+  "model": "qwen3-4b-int4",
+  "num_query": 10,
+  "output_token_lengths": [1000, 2000, 3000],
+  "max_tokens": 8000,
+  "temperature": 0.8,
+  "top_p": 0.95,
+  "enable_prefix": true,
+  "enable_tool_use": true,
+  "system_tokens": 7000,
+  "user_tokens": 100,
+  "output_file": "output/tool_call_dataset.json",
+  "tool_use_prompt_file": "prompts/tool_use_prompt.txt",
+  "tools_file": "tools.json",
+  "target_input_tokens": 7100,
+  "retry_attempts": 3,
+  "retry_delay": 2
+}

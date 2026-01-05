@@ -1,0 +1,21 @@
+{
+  "api_type": "openai",
+  "api_base": "http://localhost:8000/v1",
+  "api_key": "empty",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "num_query": 5,
+  "output_token_lengths": [1000, 2000, 5000, 7000],
+  "max_tokens": 8000,
+  "temperature": 0.8,
+  "top_p": 0.95,
+  "enable_prefix": true,
+  "enable_tool_use": true,
+  "system_tokens": 7000,
+  "user_tokens": 100,
+  "output_file": "output/tool_call_dataset_vllm.json",
+  "tool_use_prompt_file": "prompts/tool_use_prompt.txt",
+  "tools_file": "tools.json",
+  "target_input_tokens": 7100,
+  "retry_attempts": 3,
+  "retry_delay": 2
+}

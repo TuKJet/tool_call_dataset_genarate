@@ -1,0 +1,222 @@
+{
+  "tools": [
+    {
+      "type": "function",
+      "function": {
+        "name": "search_research_reports",
+        "description": "搜索研究报告数据库，获取指定行业或公司的研究报告",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "query": {
+              "type": "string",
+              "description": "搜索关键词，如'人工智能'、'新能源汽车'等"
+            },
+            "industry": {
+              "type": "string",
+              "description": "行业分类，如'科技'、'金融'、'医疗'等"
+            },
+            "limit": {
+              "type": "integer",
+              "description": "返回报告数量，默认10"
+            }
+          },
+          "required": ["query"]
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "search_news",
+        "description": "搜索新闻数据库，获取相关新闻资讯",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "keywords": {
+              "type": "string",
+              "description": "新闻关键词"
+            },
+            "category": {
+              "type": "string",
+              "description": "新闻分类，如'科技'、'财经'、'时政'等"
+            },
+            "date_range": {
+              "type": "string",
+              "description": "日期范围，如'最近一周'、'最近一个月'等"
+            },
+            "limit": {
+              "type": "integer",
+              "description": "返回新闻数量，默认20"
+            }
+          },
+          "required": ["keywords"]
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "get_weather",
+        "description": "查询指定城市和日期的天气信息",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "city": {
+              "type": "string",
+              "description": "城市名称"
+            },
+            "date": {
+              "type": "string",
+              "description": "日期，格式：YYYY-MM-DD"
+            },
+            "days": {
+              "type": "integer",
+              "description": "查询天数，默认7天"
+            }
+          },
+          "required": ["city", "date"]
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "search_attractions",
+        "description": "搜索旅游景点的详细信息",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "destination": {
+              "type": "string",
+              "description": "目的地城市或地区"
+            },
+            "category": {
+              "type": "string",
+              "description": "景点类型，如'自然景观'、'历史文化'、'主题公园'等"
+            },
+            "limit": {
+              "type": "integer",
+              "description": "返回景点数量，默认10"
+            }
+          },
+          "required": ["destination"]
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "search_hotels",
+        "description": "搜索酒店信息，包括价格、评分、设施等",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "location": {
+              "type": "string",
+              "description": "酒店位置"
+            },
+            "check_in": {
+              "type": "string",
+              "description": "入住日期，格式：YYYY-MM-DD"
+            },
+            "check_out": {
+              "type": "string",
+              "description": "退房日期，格式：YYYY-MM-DD"
+            },
+            "guests": {
+              "type": "integer",
+              "description": "入住人数"
+            },
+            "limit": {
+              "type": "integer",
+              "description": "返回酒店数量，默认10"
+            }
+          },
+          "required": ["location", "check_in", "check_out"]
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "query_database",
+        "description": "查询数据库获取业务数据，支持SQL查询",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "table": {
+              "type": "string",
+              "description": "数据表名称"
+            },
+            "columns": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "description": "要查询的列名"
+            },
+            "conditions": {
+              "type": "string",
+              "description": "查询条件，如'price > 100 AND category = \"电子\"'"
+            },
+            "limit": {
+              "type": "integer",
+              "description": "返回记录数，默认100"
+            }
+          },
+          "required": ["table"]
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "analyze_data",
+        "description": "对数据进行统计分析，包括趋势分析、相关性分析等",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "data": {
+              "type": "array",
+              "description": "要分析的数据数组"
+            },
+            "analysis_type": {
+              "type": "string",
+              "description": "分析类型，如'trend'、'correlation'、'statistics'等"
+            },
+            "metrics": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "description": "要分析的指标"
+            }
+          },
+          "required": ["data", "analysis_type"]
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "web_search",
+        "description": "在网络上搜索相关信息",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "query": {
+              "type": "string",
+              "description": "搜索查询内容"
+            },
+            "num_results": {
+              "type": "integer",
+              "description": "返回结果数量，默认10"
+            }
+          },
+          "required": ["query"]
+        }
+      }
+    }
+  ]
+}
